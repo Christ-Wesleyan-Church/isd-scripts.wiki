@@ -7,7 +7,7 @@ Instructions for setting up ISD Scripts on Azure Cloud-Shell instances.
 cd $env:HOME/clouddrive
 git clone https://github.com/Christ-Wesleyan-Church/isd-scripts.git
 mkdir $env:HOME/.config/PowerShell/
-ln -s $env:HOME/.config/PowerShell/profile.ps1 $env:HOME/clouddrive/isd-scripts/PowerShell/CloudShell/profile.ps1
+ln -s $env:HOME/clouddrive/isd-scripts/PowerShell/CloudShell/profile.ps1 $env:HOME/.config/PowerShell/profile.ps1
 ```
 
 ### Setup your .env file
