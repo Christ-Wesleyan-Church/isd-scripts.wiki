@@ -11,4 +11,4 @@ ln -s $env:HOME/.config/PowerShell/profile.ps1 $env:HOME/clouddrive/isd-scripts/
 ```
 
 ### Setup your .env file
-The .env file contains environment-specific configuration. This is not public information, so the best thing to do is get a copy of this file from someone who already has it. 😉
+The .env file contains environment-specific configuration. It needs to be dropped into `$env:HOME/clouddrive/isd_scripts/PowerShell/CloudShell`. This is not public information, so the best thing to do is get a copy of this file from someone who already has it. 😉
