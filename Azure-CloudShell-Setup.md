@@ -8,6 +8,7 @@ cd $env:HOME/clouddrive
 git clone https://github.com/Christ-Wesleyan-Church/isd-scripts.git
 mkdir -p $env:HOME/.config/PowerShell/
 ln -s $env:HOME/clouddrive/isd-scripts/PowerShell/CloudShell/profile.ps1 $env:HOME/.config/PowerShell/profile.ps1
+touch $env:HOME/clouddrive/isd-scripts/PowerShell/CloudShell/.env
 ```
 
 ### Setup your .env file
